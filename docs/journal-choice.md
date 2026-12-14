@@ -1,19 +1,19 @@
-﻿# Journal choice for Lab 9–12
+# Journal selection
 
-We selected the **Article** format of *Scientific Reports*, a peer-reviewed multidisciplinary journal published by Nature Portfolio. The study connects image processing, machine learning and dermatology. Readers in these fields can use the paired comparisons to understand when a quality score obscures variation in classifier performance. The journal has [published research on seven-class HAM10000 classification](https://www.nature.com/articles/s41598-026-46011-0). Our study examines the reliability of a fixed classifier under controlled changes to the images.
+*Scientific Reports* is a multidisciplinary, open-access journal published by Nature Portfolio. It is indexed in Web of Science and Scopus, and every article undergoes peer review by independent experts. Its scope includes computational methods and their applications in medical imaging. The journal has previously published [research on seven-class skin lesion classification using HAM10000](https://www.nature.com/articles/s41598-026-46011-0).
 
-## Preparing the manuscript
+The journal suits this study for three reasons.
 
-The [journal's submission guidelines](https://www.nature.com/srep/author-instructions/submission-guidelines) inform the structure of [article.md](article.md).
+1. **Editorial criteria.** *Scientific Reports* assesses whether the research is scientifically valid and technically sound, rather than how large or novel its effects appear. The present study reports both a substantial accuracy difference in one matched comparison and a small overall gain in error detection. Both findings are informative, and a journal that evaluates methodological soundness is a suitable venue for the second, smaller result.
+2. **Readership.** The study examines whether similar image quality scores correspond to similar classification accuracy across different types of degradation. This question connects two areas of research represented in *Scientific Reports*. For researchers in image processing, the comparison identifies differences in classifier performance that a single quality metric can obscure. For researchers in computational dermatology, it shows how changes in image quality affect the relationship between prediction confidence and accuracy.
+3. **Open access and reproducibility.** Articles are freely available, and the journal requires statements on data and code availability. The study uses a public dataset and a public classifier, and its code is available in a public repository, so these requirements can be met in full.
 
-- Keep the title within 20 words and the unstructured abstract within 200 words. Use up to six keywords.
-- Aim for at most 4,500 words of main text, excluding the abstract, methods, references and figure legends.
-- Integrate prior work and research questions into the Introduction. Use subheadings in Results and Methods. Keep the Introduction and Discussion continuous, with conclusions and future work in the Discussion.
-- Number references in order of first citation and use superscript citations. Check the final Word export for legible figures, captions and equations.
-- Complete author details, contributions, data and code availability, competing interests and any applicable acknowledgements before finalising the document.
+## Manuscript format
 
-## Additional laboratory requirements
+The manuscript follows the [Article format of *Scientific Reports*](https://www.nature.com/srep/author-instructions/submission-guidelines), which places a detailed Methods section after the Results and Discussion. It observes the main limits of the author guidelines: a title of at most 20 words, an unstructured abstract of at most 200 words, a main text of about 4,500 words, at most 60 references cited as superscripts in the Nature style, and at most 8 figures and tables.
 
-The course requires a journal justification and subject classifications. Include this justification as a course note in the final document. The classification lines following the keywords use the [ACM Computing Classification System](https://dl.acm.org/ccs) for the supervised classification task and the [AMS MSC2020 database](https://mathscinet.ams.org/mathscinet/msc/msc2020.html?s=68T07) for the neural network and pattern recognition topics.
+## Subject classification
 
-The introduction draws on the primary 0.01 tolerance in results/bootstrap/matched_intervals.csv and the two error AUROC contrasts in results/bootstrap/reliability_intervals.csv. The 35-image example belongs to validation and remains separate from these test results.
+The [ACM Computing Classification System](https://dl.acm.org/ccs) places the study primarily under *Computing methodologies → Supervised learning by classification*, because the classifier assigns each photograph to one of seven predefined lesion categories. Two further concepts describe the setting: *Computing methodologies → Computer vision*, because the inputs are photographs altered by controlled image transformations, and *Applied computing → Life and medical sciences → Health informatics*, because the application is the classification of skin lesions.
+
+Under the [AMS Mathematics Subject Classification](https://mathscinet.ams.org/mathscinet/msc/msc2020.html?s=68T07), the primary topic is artificial neural networks and deep learning (68T07), reflecting the use of a convolutional neural network. Pattern recognition (68T10) is a secondary topic because the analysis examines how changes in visual features affect class predictions. Biomedical imaging and signal processing (92C55) is a further secondary topic because the images are dermoscopic photographs and the degradations are image-processing operations.
